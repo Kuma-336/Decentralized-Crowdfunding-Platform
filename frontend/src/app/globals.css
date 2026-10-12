@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+:root {
+  --background: #081622;
+  --foreground: #e6f9ff;
+  --font-dao-sans: "Trebuchet MS", "Gill Sans", "Segoe UI", sans-serif;
+  --font-dao-mono: "Consolas", "Lucida Console", "Courier New", monospace;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-dao-sans);
+  --font-mono: var(--font-dao-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-dao-sans);
+}
